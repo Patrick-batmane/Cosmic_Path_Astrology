@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cosmic Path Astrology – Personalized Star Predictions</title>
+    <meta
+      name="description"
+      content="Enter your birth details and discover personalized astrology predictions for career, health, relationships, finance, education, and spiritual growth."
+    />
+    <meta name="keywords" content="astrology, horoscope, zodiac, birth chart, predictions, cosmic path" />
+    <meta name="author" content="Celestial Guidance" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="starfield"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="logo">
+          <span class="logo-mark">☾</span>
+          <span class="logo-text">Cosmic Path<span> Astrology</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span><span></span>
+          </button>
+          <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#prediction-form">Get Prediction</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section id="hero" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-kicker">Mystic Guidance, Modern Insight</p>
+            <h1>Discover what the stars reveal about you.</h1>
+            <p class="hero-subtitle">
+              Enter your birth details and explore a personalized astrology reading focused on the area of life that
+              matters most right now.
+            </p>
+            <div class="hero-actions">
+              <a href="#prediction-form" class="btn btn-primary">Get My Prediction</a>
+              <button class="btn btn-ghost" type="button" data-scroll-target="#about">How it works</button>
+            </div>
+            <div class="hero-meta" aria-hidden="true">
+              <span>☉ Sun • ☽ Moon • ↑ Rising</span>
+              <span>Career • Love • Health • Purpose</span>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="orbital">
+              <div class="orbital-core">
+                <span class="orbital-symbol">✦</span>
+              </div>
+              <div class="orbit orbit-1">
+                <span class="zodiac-symbol">♈</span>
+                <span class="zodiac-symbol">♋</span>
+              </div>
+              <div class="orbit orbit-2">
+                <span class="zodiac-symbol">♎</span>
+                <span class="zodiac-symbol">♑</span>
+              </div>
+              <div class="orbit orbit-3">
+                <span class="zodiac-symbol">♊</span>
+                <span class="zodiac-symbol">♓</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Astrology Form Section -->
+      <section id="prediction-form" class="section">
+        <div class="container two-column">
+          <div>
+            <h2>Get your personalized astrology prediction</h2>
+            <p class="section-intro">
+              Share your birth details and choose the life area you would like to focus on. We will interpret the
+              celestial patterns to offer gentle guidance.
+            </p>
+            <form id="astro-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fullName">Full Name</label>
+                  <input id="fullName" name="fullName" type="text" autocomplete="name" required />
+                  <p class="field-error" data-error-for="fullName"></p>
+                </div>
+
+                <div class="field">
+                  <label for="dateOfBirth">Date of Birth</label>
+                  <input id="dateOfBirth" name="dateOfBirth" type="date" required />
+                  <p class="field-error" data-error-for="dateOfBirth"></p>
+                </div>
+
+                <div class="field">
+                  <label for="timeOfBirth">Time of Birth</label>
+                  <input id="timeOfBirth" name="timeOfBirth" type="time" required />
+                  <p class="field-error" data-error-for="timeOfBirth"></p>
+                </div>
+
+                <div class="field">
+                  <label for="placeOfBirth">Place of Birth</label>
+                  <input
+                    id="placeOfBirth"
+                    name="placeOfBirth"
+                    type="text"
+                    placeholder="City, State, Country"
+                    autocomplete="off"
+                    required
+                  />
+                  <p class="field-error" data-error-for="placeOfBirth"></p>
+                </div>
+
+                <fieldset class="field field-inline">
+                  <legend>Gender</legend>
+                  <div class="choice-group">
+                    <label class="choice">
+                      <input type="radio" name="gender" value="female" required />
+                      <span>Female</span>
+                    </label>
+                    <label class="choice">
+                      <input type="radio" name="gender" value="male" />
+                      <span>Male</span>
+                    </label>
+                    <label class="choice">
+                      <input type="radio" name="gender" value="nonbinary" />
+                      <span>Non-binary</span>
+                    </label>
+                    <label class="choice">
+                      <input type="radio" name="gender" value="prefer_not" />
+                      <span>Prefer not to say</span>
+                    </label>
+                  </div>
+                  <p class="field-error" data-error-for="gender"></p>
+                </fieldset>
+
+                <div class="field">
+                  <label for="focusArea">Area of Focus</label>
+                  <select id="focusArea" name="focusArea" required>
+                    <option value="">Select an area…</option>
+                    <option value="career">Career</option>
+                    <option value="health">Health</option>
+                    <option value="relationships">Relationships</option>
+                    <option value="finance">Finance</option>
+                    <option value="education">Education</option>
+                    <option value="spiritual">Spiritual Growth</option>
+                  </select>
+                  <p class="field-error" data-error-for="focusArea"></p>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Get My Prediction</span>
+                <span class="btn-glow-dot"></span>
+              </button>
+
+              <p class="form-note">
+                Your details are used only to generate this reading. No data is stored or shared.
+              </p>
+            </form>
+          </div>
+
+          <!-- Prediction Output Section -->
+          <aside class="prediction-panel" aria-live="polite" aria-atomic="true">
+            <h3>Your cosmic insight</h3>
+            <p class="prediction-placeholder">
+              Your personalized prediction will appear here after you complete the form. The stars are waiting…
+            </p>
+            <div class="prediction-card" hidden>
+              <p class="prediction-heading" id="prediction-intro"></p>
+              <p class="prediction-body" id="prediction-main"></p>
+              <p class="prediction-footer" id="prediction-footer"></p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- About Astrology Section -->
+      <section id="about" class="section section-alt">
+        <div class="container two-column">
+          <div>
+            <h2>How astrology illuminates your path</h2>
+            <p class="section-intro">
+              Astrology observes the relationship between planetary movements and life on Earth. Your birth chart is a
+              symbolic map of the sky the moment you were born, reflecting your tendencies, patterns, and potential.
+            </p>
+            <div class="info-grid">
+              <article class="info-card">
+                <h3>Birth chart blueprint</h3>
+                <p>
+                  Your Sun, Moon, and Rising signs form the core of your astrological identity, highlighting how you
+                  express yourself, feel, and move through the world.
+                </p>
+              </article>
+              <article class="info-card">
+                <h3>Planetary themes</h3>
+                <p>
+                  Each planet carries a specific theme—from ambition and structure to love and intuition. Their
+                  positions reveal areas of opportunity and growth.
+                </p>
+              </article>
+              <article class="info-card">
+                <h3>Cycles & timing</h3>
+                <p>
+                  As planets continue to move, they activate parts of your chart at different times, mirroring cycles of
+                  change, challenge, and renewal in your life.
+                </p>
+              </article>
+              <article class="info-card">
+                <h3>Guidance, not fate</h3>
+                <p>
+                  Astrology offers language and perspective. It does not remove your free will—it simply shines a light
+                  on the path so you can choose your steps with more clarity.
+                </p>
+              </article>
+            </div>
+          </div>
+          <div class="about-visual" aria-hidden="true">
+            <div class="moon-orbit">
+              <div class="moon"></div>
+              <div class="constellation constellation-1"></div>
+              <div class="constellation constellation-2"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Us Section -->
+      <section id="contact" class="section">
+        <div class="container two-column">
+          <div>
+            <h2>Contact Cosmic Path</h2>
+            <p class="section-intro">
+              Have a question, feedback, or collaboration idea? Send us a message and we will get back to you as soon as
+              we can.
+            </p>
+            <form id="contact-form" novalidate>
+              <div class="field">
+                <label for="contactName">Name</label>
+                <input id="contactName" name="contactName" type="text" autocomplete="name" required />
+                <p class="field-error" data-error-for="contactName"></p>
+              </div>
+              <div class="field">
+                <label for="contactEmail">Email</label>
+                <input id="contactEmail" name="contactEmail" type="email" autocomplete="email" required />
+                <p class="field-error" data-error-for="contactEmail"></p>
+              </div>
+              <div class="field">
+                <label for="contactMessage">Message</label>
+                <textarea
+                  id="contactMessage"
+                  name="contactMessage"
+                  rows="4"
+                  placeholder="Share your thoughts, questions, or ideas…"
+                  required
+                ></textarea>
+                <p class="field-error" data-error-for="contactMessage"></p>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+              </button>
+              <p class="form-note" id="contact-status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="contact-details">
+            <h3>Stay connected</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:hello@cosmicpathastro.com">hello@cosmicpathastro.com</a>
+              </li>
+              <li>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+1234567890">+1 (234) 567-890</a>
+              </li>
+            </ul>
+            <div class="social-row" aria-label="Social media">
+              <a href="#" aria-label="Visit our Instagram" class="social-icon">⌾</a>
+              <a href="#" aria-label="Visit our Twitter" class="social-icon">✧</a>
+              <a href="#" aria-label="Visit our YouTube" class="social-icon">◌</a>
+            </div>
+            <p class="contact-note">
+              Follow for daily cosmic insights, transit updates, and reflective prompts to support your journey.
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- Webhook response modal -->
+    <div
+      id="webhook-response-modal"
+      class="webhook-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="webhook-response-title"
+      hidden
+    >
+      <div class="webhook-modal-backdrop" data-close-modal></div>
+      <div class="webhook-modal-content">
+        <header class="webhook-modal-header">
+          <h2 id="webhook-response-title">Message received</h2>
+          <button class="webhook-modal-close" type="button" aria-label="Close response dialog" data-close-modal>
+            ✕
+          </button>
+        </header>
+        <div class="webhook-modal-body">
+          <p class="webhook-modal-intro">
+            Here is the response returned from our processing service:
+          </p>
+          <pre class="webhook-modal-code" id="webhook-response-body"></pre>
+        </div>
+        <footer class="webhook-modal-footer">
+          <button class="btn btn-ghost btn-full" type="button" data-close-modal>Close</button>
+        </footer>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">© <span id="year"></span> Cosmic Path Astrology. All rights reserved.</p>
+        <p class="footer-disclaimer">
+          Disclaimer: Astrology predictions are for guidance purposes only and should not replace professional advice.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
